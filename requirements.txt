@@ -1,0 +1,25 @@
+# Auto-generated candidate requirements (no versions). Please review and pin versions as needed.
+Pillow
+contourpy
+cycler
+python-dateutil
+fontTools
+fsspec
+functorch
+jinja2
+kiwisolver
+matplotlib
+more-itertools
+mpmath
+networkx
+numpy
+packaging
+pandas
+pygame
+pyparsing
+pytz
+sympy
+torch
+tqdm
+typing-extensions
+zipp
